@@ -1,0 +1,60 @@
+/* Sleek modern theme for Streamlit dashboard */
+
+/* Main background */
+.stApp {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Cards/Containers (using block containers) */
+div[data-testid="stVerticalBlock"] > div {
+    background: rgba(30, 30, 30, 0.7);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: 20px;
+}
+
+/* Inputs and Buttons */
+.stTextInput > div > div > input, 
+.stNumberInput > div > div > input {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+.stButton > button {
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(110, 142, 251, 0.4);
+}
+
+/* Checkboxes */
+.stCheckbox > label > div[role="checkbox"] {
+    background-color: #2a2a2a;
+    border-color: #555;
+}
+
+/* Divider */
+hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
